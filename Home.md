@@ -8,6 +8,8 @@
 
 - Calculate absolute height and pressure at run-time during integration of trajectory so that we have a pressure which is consistent with the thermodynamic fields, and don't have to calculate for the entire domain.
 
+- There may be some steps at the end of creating the forcings that could be worth having as a separate, fourth, step (basically adding any parameters that do not need interaction with the domain/trajectory data)
+
 - Convergence check for velocity integration in trajectory integration?
 
 - Averaging area needs to be larger that LES size? SB: Physically this makes more sense, although we can allow for deriving the forcings from a smaller number of columns in sensitivity/limit studies.
