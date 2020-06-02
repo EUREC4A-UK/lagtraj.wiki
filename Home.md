@@ -1,16 +1,16 @@
-- should match instead of round lat lon
+- Should match latitude and longitude between different datasets using a tolerance margin, rather than use rounded lat lon.
 
-- time integration currently uses end and it iterates with the start and end point of velocity field
+- Trajectory integration currently uses both start and end of the time interval of interpolation, but does not do time interpolation (on purpose, except as a first guess when the stat time is in between time steps). It iterates to find a consistent the start and end point of velocity field.
 
-- selected vertical part of column used for moisture weighted velocity. Might want to detect the inversion. LowerTroposphereHumidityWeighted. Roel uses velocity at a specific pressure level. Steef has implemented velocity at height
+- Selected vertical part of column used for moisture weighted velocity (LowerTroposphereHumidityWeighted). Might want to detect the inversion.  Roel uses velocity at a specific pressure level. Steef has implemented velocity at height.
 
-- mask out part of the domain which is say over the land when calculating gradients, currently this box is based on defining the number of degrees of the box
+- Mask out part of the domain which is say over the land when calculating gradients (so we can get them all the way down to the surface), currently this box is based on defining the number of degrees of the box.
 
-- calculate absolute height and pressure at run-time during integration of trajectory so that we have a pressure which is consistent with the thermodynamic fields, and don't have to calculate for the entire domain
+- Calculate absolute height and pressure at run-time during integration of trajectory so that we have a pressure which is consistent with the thermodynamic fields, and don't have to calculate for the entire domain.
 
-- convergence check for velocity integration in trajectory integration?
+- Convergence check for velocity integration in trajectory integration?
 
-- averaging area needs to be larger that LES size?
+- Averaging area needs to be larger that LES size? SB: Physically this makes more sense, although we can allow for deriving the forcings from a smaller number of columns in sensitivity/limit studies.
 
 
 
