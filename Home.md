@@ -12,6 +12,9 @@
 
 - Averaging area needs to be larger that LES size? SB: Physically this makes more sense, although we can allow for deriving the forcings from a smaller number of columns in sensitivity/limit studies.
 
+- It should probably be an option to use a different area for mean profiles and gradients.
+
+
 
 
 
